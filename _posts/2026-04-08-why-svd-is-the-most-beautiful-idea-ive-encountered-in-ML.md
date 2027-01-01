@@ -1,6 +1,11 @@
+---
+title: "Why SVD Is the Most Beautiful Idea I’ve Encountered in ML"
+date: 2026-04-08
+permalink: /why-svd-is-the-most-beautiful-idea-ive-encountered-in-ML/
+excerpt: "I started learning SVD because I wanted to understand why NumPy’s pinv still works when a matrix has no inverse."
+---
 
-
-Why SVD is the Most Beautiful Idea I've Encountered in ML · Feature Essay · 11 min read · Linear Algebra · Machine Learning · Curiosity
+*Feature Essay · Linear Algebra · Machine Learning · Curiosity*
 
 ---
 
