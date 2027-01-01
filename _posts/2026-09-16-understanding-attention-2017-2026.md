@@ -172,25 +172,7 @@ One way to let the frames interact is to put all the patches into a single seque
 
 One frame gives me 196² = 38,416 scores per head. At 32 frames I have 6,272 tokens, so I need **6,272² = 39,337,984 scores**. That’s 1,024 times as many comparisons for 32 times as many frames.
 
-<div id="attention-cost">
-  <div class="att-controls" hidden>
-    <label for="att-frames">Frames <output for="att-frames">32</output></label>
-    <div class="att-range"><span>1</span><input id="att-frames" type="range" min="1" max="128" value="32" /><span>128</span></div>
-  </div>
-  <div class="att-summary" aria-live="polite" aria-atomic="true">
-    <strong><span id="att-count">32 frames</span> × 196 patches</strong>
-    <div class="att-row"><span>Tokens</span><b id="att-tokens">6,272</b></div>
-    <div class="att-bar"><span id="att-linear" style="width: 25%"></span></div>
-    <div class="att-row"><span>Scores per head</span><b id="att-scores">39,337,984</b></div>
-    <div class="att-bar"><span id="att-square" style="width: 6.25%"></span></div>
-    <div class="att-row"><span>Scores vs. one frame</span><b id="att-factor">1,024×</b></div>
-    <div class="att-row"><span>One FP16 matrix</span><b id="att-memory">75.03 MiB</b></div>
-  </div>
-  <small>Each bar shows a fraction of its own total at 128 frames. Memory assumes we store every score at two bytes each.</small>
-</div>
-<script defer src="/assets/js/attention-2017-2026.js"></script>
-
-Double the clip from 32 to 64 frames and the score matrix alone goes from about 75 MiB to 300 MiB. There are several ways to bring that cost down.
+At two bytes per score (FP16), storing that matrix takes about 75 MiB per head. Double the clip to 64 frames and it takes about 300 MiB. There are several ways to bring that cost down.
 
 | Model | What the researchers tried |
 | --- | --- |

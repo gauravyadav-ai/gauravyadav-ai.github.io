@@ -26,56 +26,11 @@
 .att-root { border-top: 1px solid; }
 .att-sum { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.2; }
 .att-sum sub, .att-sum sup { position: static; line-height: 1; }
-#attention-cost {
-  --att-blue: #126788;
-  --att-track: #e3edf1;
-  margin: 1.5em 0;
-  padding: 1.1em;
-  border: 1px solid var(--global-border-color);
-  border-radius: 0.4em;
-  font-variant-numeric: tabular-nums;
-}
-html[data-theme="dark"] #attention-cost {
-  --att-blue: #81d8ee;
-  --att-track: #363d44;
-}
-#attention-cost label, #attention-cost .att-range, #attention-cost .att-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5em;
-}
-#attention-cost label { font-weight: bold; margin: 0; }
-#attention-cost output, #attention-cost b { color: var(--att-blue); }
-#attention-cost .att-range, #attention-cost .att-summary { font-size: 0.9em; }
-#attention-cost .att-range { margin: 0.35em 0 0.8em; }
-#attention-cost input {
-  background: transparent;
-  min-width: 0;
-  height: 2.2em;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  box-shadow: none;
-  accent-color: var(--att-blue);
-  cursor: pointer;
-}
-#attention-cost input:focus-visible { outline: 2px solid var(--att-blue); outline-offset: 2px; }
-#attention-cost .att-row { flex-wrap: wrap; margin-top: 0.5em; }
-#attention-cost .att-bar, #attention-cost .att-bar span {
-  height: 0.55em;
-  border-radius: 0.1em;
-  background: var(--att-track);
-}
-#attention-cost .att-bar { margin: 0.2em 0 0.75em; }
-#attention-cost .att-bar span { display: block; background: var(--att-blue); }
-#attention-cost small { display: block; margin-top: 1em; line-height: 1.45; }
 @media (max-width: 560px) {
-  #attention-cost { padding: 0.65em; }
-  .page__content:has(#attention-cost) :is(th, td) {
+  .page__content:has(.att-equation) :is(th, td) {
     padding: 0.45em 0.3em;
     overflow-wrap: normal;
     hyphens: auto;
   }
-  .page__content:has(#attention-cost) table:has(th:nth-child(4)) { font-size: 0.77em; }
+  .page__content:has(.att-equation) table:has(th:nth-child(4)) { font-size: 0.77em; }
 }
