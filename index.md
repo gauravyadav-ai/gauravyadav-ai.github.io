@@ -9,11 +9,11 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I’m Gaurav, a data scientist focused on **image and video modelling** and **visual representation learning**. I study how a network’s architecture and training objective influence what it remembers and where it fails.
+Hi, I’m Gaurav, a data scientist and M.Tech student at Delhi Technological University. I’m interested in **image and video modelling** and **visual representation learning**.
 
 I got into computer vision through semantic segmentation. Even when my models scored well, their [segmentation masks](/first-post/) often missed small objects or blurred the boundaries between them.
 
-That led me to build a [memory-augmented U-Net](/cv/#memory-augmented-semantic-segmentation) that uses cross-attention to give each pixel access to a shared memory of the whole image. In my experiments, it achieved a higher mean intersection over union (mIoU) than a standard DeepLab baseline.
+My [segmentation project](/cv/#semantic-segmentation) led to a manuscript that’s now under review. I’m curious about how these errors play out in video. If a model loses sight of an object for a few frames, can it still follow what happens to it?
 
 ## Research Interests
 
@@ -48,6 +48,6 @@ I work in **Python** with **PyTorch** and **NumPy**. My background spans compute
 
 I want to build efficient, reliable vision models. I start from first principles, working through the intuition and maths behind a design choice, then looking for the experiment that tests it.
 
-With segmentation, I wanted to know whether seeing the whole image would help a model classify a single pixel. Now I’m asking a similar question about video. **How much of the past does a model need to remember to understand what’s happening now?**
+The question I keep coming back to is simple. **How much of the past does a model need to remember to understand what’s happening now?**
 
 [Read my blog](/year-archive/) · [View my CV](/cv/)

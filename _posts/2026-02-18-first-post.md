@@ -62,13 +62,9 @@ So the model predicts:
 
 ---
 
-## Fix Attempt: Global Memory
+## What I checked next
 
-I introduced a memory module that stores global context vectors.
-
-Pixels attend to this memory before prediction.
-
-Result: the model stopped fragmenting objects and improved structural consistency.
+I went back to the images where the model had struggled and compared the predicted masks with the annotations. Could I still see the smaller objects? Did the outline follow the edge of the object? Those checks helped me see which mistakes persisted even when the overall score went up.
 
 ---
 
