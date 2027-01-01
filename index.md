@@ -1,10 +1,12 @@
 ---
 layout: single
 title: "Gaurav Yadav"
-seo_title: "Gaurav Yadav | Image and Video Modelling"
+seo_title: "Gaurav Yadav — Image and Video Modelling"
 excerpt: "I’m Gaurav Yadav, a data scientist studying how neural networks represent images and video, what they remember and why they fail."
 author_profile: true
 permalink: /
+redirect_from:
+  - /about.html
 ---
 
 Hi, I’m Gaurav, a data scientist focused on **image and video modelling** and **visual representation learning**. I study how a network’s architecture and training objective influence what it remembers and where it fails.
