@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to place four photographs on a unit circle</title>
+  <desc id="desc">In A, a vertical line separates two dogs on the left from two cars on the right. In B, dogs and cars alternate around the same circle, so no straight line separates them.</desc>
+  <defs>
+    <circle id="dog" r="14" fill="#155da0" stroke="#fff" stroke-width="2"/>
+    <rect id="car" x="-13" y="-13" width="26" height="26" rx="2" fill="#be4b13" stroke="#fff" stroke-width="2"/>
+    <circle id="unit" r="98.995" fill="#fff" stroke="#8ca2b6" stroke-width="2.5"/>
+  </defs>
+  <rect width="600" height="340" rx="14" fill="#f4f7fa"/>
+  <g fill="#1c354b" font-family="Arial, Helvetica, sans-serif" font-size="25">
+    <g font-weight="bold" text-anchor="middle">
+      <text x="150" y="38">A</text>
+      <text x="450" y="38">B</text>
+    </g>
+    <g transform="translate(150 160)">
+      <use href="#unit"/>
+      <path d="M0 -110V110" stroke="#334c60" stroke-width="3" stroke-dasharray="8 6"/>
+      <use href="#dog" x="-70" y="-70"/>
+      <use href="#dog" x="-70" y="70"/>
+      <use href="#car" x="70" y="-70"/>
+      <use href="#car" x="70" y="70"/>
+    </g>
+    <g transform="translate(450 160)">
+      <use href="#unit"/>
+      <use href="#dog" x="-70" y="-70"/>
+      <use href="#car" x="-70" y="70"/>
+      <use href="#car" x="70" y="-70"/>
+      <use href="#dog" x="70" y="70"/>
+    </g>
+    <use href="#dog" x="183" y="304"/>
+    <text x="206" y="313">Dogs</text>
+    <use href="#car" x="335" y="304"/>
+    <text x="358" y="313">Cars</text>
+  </g>
+</svg>
