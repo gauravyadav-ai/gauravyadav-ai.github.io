@@ -2,14 +2,14 @@
 layout: single
 title: "Gaurav Yadav"
 seo_title: "Gaurav Yadav — Image and Video Modelling"
-excerpt: "I’m Gaurav Yadav, a data scientist studying how neural networks represent images and video, what they remember and why they fail."
+excerpt: "I’m Gaurav Yadav, an M.Tech Data Science student interested in how neural networks represent images and video, what they remember and why they fail."
 author_profile: true
 permalink: /
 redirect_from:
   - /about.html
 ---
 
-Hi, I’m Gaurav, a data scientist and M.Tech student at Delhi Technological University. I’m interested in **image and video modelling** and **visual representation learning**.
+Hi, I’m Gaurav, an M.Tech Data Science student at Delhi Technological University. I’m interested in **image and video modelling** and **visual representation learning**.
 
 I got into computer vision through semantic segmentation. Even when my models scored well, their [segmentation masks](/first-post/) often missed small objects or blurred the boundaries between them.
 
